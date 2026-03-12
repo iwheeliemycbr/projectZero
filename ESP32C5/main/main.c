@@ -167,7 +167,7 @@
 #define SD_MISO_PIN        9
 #define SD_MOSI_PIN        10
 #define SD_CLK_PIN         8
-#define SD_CS_PIN          7
+#define SD_CS_PIN          A0
 
 #define MY_LOG_INFO(tag, fmt, ...) printf("" fmt "\n", ##__VA_ARGS__)
 
