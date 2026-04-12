@@ -164,10 +164,10 @@
 #define GPS_BAUD_M5STACK   115200
 
 // SD Card SPI pins (Marauder compatible)
-#define SD_MISO_PIN        2
-#define SD_MOSI_PIN        7  
-#define SD_CLK_PIN         6
-#define SD_CS_PIN          10
+#define SD_MISO_PIN        D9
+#define SD_MOSI_PIN        D10  
+#define SD_CLK_PIN         D8
+#define SD_CS_PIN          A0
 
 #define MY_LOG_INFO(tag, fmt, ...) printf("" fmt "\n", ##__VA_ARGS__)
 
